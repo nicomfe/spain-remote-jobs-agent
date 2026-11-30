@@ -47,6 +47,15 @@ test("published layout places exist", () => {
   const jobs = JSON.parse(readFileSync(jobsPath, "utf8"));
   assert.ok(Array.isArray(jobs));
   assert.ok(jobs.length > 0, "jobs.json should list qualifying roles");
+  const catalogPath = join(root, "data/JOBS.md");
+  assert.ok(existsSync(catalogPath), "missing data/JOBS.md");
+  const catalog = readFileSync(catalogPath, "utf8");
+  for (const role of jobs) {
+    assert.ok(catalog.includes(`](${role.url})`), `${role.id} missing from data/JOBS.md`);
+    if (typeof role.description === "string" && role.description.length > 80) {
+      assert.equal(catalog.includes(role.description.slice(0, 80)), false, `${role.id} posting text leaked into data/JOBS.md`);
+    }
+  }
   for (const role of jobs) {
     for (const field of ROLE_FIELDS) {
       assert.ok(Object.hasOwn(role, field), `${role.id ?? "role"} missing ${field}`);

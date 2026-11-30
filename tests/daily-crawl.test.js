@@ -72,7 +72,7 @@ test("a scheduled run crawls the kept boards and rewrites jobs.json", async () =
   assert.ok(written.some((role) => role.ats === "lever" && role.board === "lodgify"));
   assert.ok(written.length >= 2);
   assert.deepEqual(issues, []);
-  assert.deepEqual(committed, [["data/jobs.json", "data/directory.json"]]);
+  assert.deepEqual(committed, [["data/jobs.json", "data/directory.json", "data/JOBS.md"]]);
 });
 
 test("the droplet schedule invokes npm run crawl -- --hand --live", () => {

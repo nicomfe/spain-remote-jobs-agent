@@ -5,7 +5,7 @@ The source of truth is the public directory of startups that will employ someone
 ## Quick path
 
 1. Read this file for the product rules.
-2. Open `data/directory.json` and `data/jobs.json` for the published Directory. The hand seed lives in `data/hand.json`.
+2. Open [`data/JOBS.md`](data/JOBS.md) for the current roles. `data/directory.json` and `data/jobs.json` are the published Directory. The hand seed lives in `data/hand.json`.
 3. Implementers load [.cursor/skills/orchestrator/SKILL.md](.cursor/skills/orchestrator/SKILL.md). Terms live in [GLOSSARY.md](GLOSSARY.md).
 
 ## Who gets on the Directory
@@ -22,7 +22,7 @@ The second gate is a **Qualifying role**: an open role that is **Spain-employabl
 
 | Surface | What it is |
 |---------|------------|
-| Published Directory | `data/directory.json` and `data/jobs.json` in this repo. Hiring contacts are kept private. |
+| Published Directory | `data/directory.json` and `data/jobs.json` in this repo. [`data/JOBS.md`](data/JOBS.md) lists the same roles. Hiring contacts are kept private. |
 | Crawl | A pass over the boards of companies already kept on the Directory. |
 | Agent | Find roles, see why a startup is listed, apply only after a yes, at most 3 messages a day, with hiring contacts kept private. Apply is not hosted on the public MCP. |
 
@@ -43,9 +43,9 @@ Discovery starts from a **hand list**. Companies kept with `"via": "hand"` stay 
 | `lib/ats/` | Generic ATS adapters (Greenhouse, Ashby, Lever, Teamtailor, and unused big-company adapters). Keep/drop of Spain-employable roles sits outside them. |
 | `lib/spain-employable.js` | Spain-employable judge: keep a role with an eligibility class and evidence, or drop it. |
 | `lib/directory.js` | Startup gate, strike-off, exclusion list, and published Directory records. |
-| `scripts/crawl.mjs` | Crawl kept Directory boards into `data/jobs.json` (qualifying roles only) and refresh `data/directory.json`. |
+| `scripts/crawl.mjs` | Crawl kept Directory boards into `data/jobs.json` (qualifying roles only), refresh `data/JOBS.md`, and refresh `data/directory.json`. |
 | `scripts/private_data.sh` | Encrypt contacts, cursors, and headcount notes into the private repo. The local ciphertext checkout is the sibling directory `spain-remote-jobs-agent-data`. `jobs.json` and `directory.json` stay here. |
-| `data/` | Published JSON (`directory.json`, `jobs.json`) and the hand seed (`hand.json`, no contacts). |
+| `data/` | Published JSON (`directory.json`, `jobs.json`), the generated role list (`JOBS.md`), and the hand seed (`hand.json`, no contacts). |
 | `mcp/` | MCP server |
 | `skills/` | Agent skill |
 | `web/` | Landing page |

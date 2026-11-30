@@ -264,7 +264,7 @@ export async function runDiscover({
       directory,
       isAbsolute(args.directoryOut) ? args.directoryOut : join(root, args.directoryOut),
     );
-    await gitCommit(["data/jobs.json", "data/directory.json"]);
+    await gitCommit(["data/jobs.json", "data/directory.json", "data/JOBS.md"]);
     return { roles, directory };
   } catch (error) {
     const body = sanitizeIssueBody(error instanceof Error ? error.stack || error.message : String(error));

@@ -95,7 +95,7 @@ test("a scheduled run rediscovers boards, re-judges eligibility, and updates the
   assert.ok(jobs.some((role) => role.board === "smallco"));
   assert.ok(jobs.some((role) => role.board === "wf-qualifier"));
   assert.deepEqual(issues, []);
-  assert.deepEqual(committed, [["data/jobs.json", "data/directory.json"]]);
+  assert.deepEqual(committed, [["data/jobs.json", "data/directory.json", "data/JOBS.md"]]);
 });
 
 test("the run covers YC and Common Crawl", async () => {

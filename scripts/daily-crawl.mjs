@@ -1,6 +1,6 @@
 // Scheduled crawl of kept Directory boards.
 // The droplet cron calls this with --live. Tests pass --fixture-dir.
-// A successful crawl commits the public JSON, rebases it onto origin main, and pushes.
+// A successful crawl commits the public JSON and data/JOBS.md, rebases onto origin main, and pushes.
 // A failed crawl opens a GitHub issue only when CRAWL_OPEN_ISSUE=1.
 // The issue body must not print contacts, cursors, or DATA_KEY.
 
@@ -127,7 +127,7 @@ export async function runDailyCrawl({
   try {
     if (crawl) await crawl();
     else await runCrawl(parseArgs(argvFromEnv(argv)));
-    await gitCommit(["data/jobs.json", "data/directory.json"]);
+    await gitCommit(["data/jobs.json", "data/directory.json", "data/JOBS.md"]);
   } catch (error) {
     const body = sanitizeIssueBody(error instanceof Error ? error.stack || error.message : String(error));
     await openIssue({ title: "Daily crawl failed", body });

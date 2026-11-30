@@ -1,5 +1,5 @@
 // Crawl kept Directory boards (or one Greenhouse board and one Ashby board)
-// into data/jobs.json.
+// into data/jobs.json and a readable catalog at data/JOBS.md.
 // Adapters return every open role; keep/drop of Spain-employable roles happens
 // here via lib/spain-employable.js. Qualifying roles are written with a place
 // class, eligibility class, evidence, the posting text, and stated pay when present.
@@ -86,9 +86,68 @@ export async function crawlBoards(companies, capturedAt) {
   return roles;
 }
 
+function formatAmount(value) {
+  return String(value).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+}
+
+function formatPay(pay) {
+  if (!pay) return "";
+  const min = Number.isFinite(pay.min) ? pay.min : null;
+  const max = Number.isFinite(pay.max) ? pay.max : null;
+  if (min === null && max === null) return "";
+  const span = min !== null && max !== null && min !== max
+    ? `${formatAmount(min)}–${formatAmount(max)}`
+    : formatAmount(min ?? max);
+  const period = pay.period === "year" ? "yr" : pay.period === "month" ? "mo" : pay.period === "hour" ? "hr" : pay.period;
+  const currency = pay.currency ? ` ${pay.currency}` : "";
+  return `${span}${currency}${period ? `/${period}` : ""}`;
+}
+
+function catalogLinkText(title) {
+  return String(title).replaceAll("\\", "\\\\").replaceAll("[", "\\[").replaceAll("]", "\\]");
+}
+
+/** Readable list of the same roles written to jobs.json. Posting text stays in the JSON. */
+export function jobsCatalogMarkdown(roles) {
+  const list = Array.isArray(roles) ? roles : [];
+  const byCompany = new Map();
+  for (const role of list) {
+    const company = role.company || "Unknown";
+    if (!byCompany.has(company)) byCompany.set(company, []);
+    byCompany.get(company).push(role);
+  }
+  const companies = [...byCompany.keys()].sort((a, b) => a.localeCompare(b, "en"));
+  const paid = list.filter((role) => formatPay(role.stated_pay)).length;
+  const roleWord = list.length === 1 ? "role" : "roles";
+  const companyWord = companies.length === 1 ? "company" : "companies";
+  const paySentence = paid === 1 ? "1 role states pay." : `${paid} roles state pay.`;
+  const lines = [
+    "# Open roles",
+    "",
+    "Generated from the qualifying roles in `jobs.json`. The posting text stays in that file.",
+    "",
+    `${list.length} ${roleWord} at ${companies.length} ${companyWord}. ${paySentence}`,
+    "",
+  ];
+  for (const company of companies) {
+    lines.push(`## ${company}`, "");
+    const companyRoles = byCompany.get(company).slice().sort(
+      (a, b) => a.title.localeCompare(b.title, "en") || String(a.url).localeCompare(String(b.url), "en"),
+    );
+    for (const role of companyRoles) {
+      const pay = formatPay(role.stated_pay);
+      const tail = [role.eligibility_class, pay].filter(Boolean).join(" · ");
+      lines.push(`- [${catalogLinkText(role.title)}](${role.url})${tail ? ` · ${tail}` : ""}`);
+    }
+    lines.push("");
+  }
+  return `${lines.join("\n").replace(/\n$/, "")}\n`;
+}
+
 export function writeJobs(roles, outPath = DEFAULT_OUT) {
   mkdirSync(dirname(outPath), { recursive: true });
   writeFileSync(outPath, `${JSON.stringify(roles, null, 2)}\n`);
+  writeFileSync(join(dirname(outPath), "JOBS.md"), jobsCatalogMarkdown(roles));
 }
 
 export function writeDirectory(records, outPath = DEFAULT_DIRECTORY) {

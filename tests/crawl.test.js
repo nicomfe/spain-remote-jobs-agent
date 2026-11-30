@@ -65,6 +65,49 @@ test("stated pay on a posting is stored; a posting with none is still written", 
   assert.equal(unpaid.title, "Support Specialist");
 });
 
+test("writeJobs writes a markdown catalog beside jobs.json without the posting text", () => {
+  const dir = mkdtempSync(join(tmpdir(), "jobs-catalog-"));
+  const out = join(dir, "jobs.json");
+  const roles = [
+    {
+      company: "Typeform",
+      title: "AI Lead",
+      url: "https://example.com/ai",
+      eligibility_class: "spain-named",
+      stated_pay: { min: 54000, max: 95000, currency: "EUR", period: "year" },
+      description: "This posting body must stay out of the catalog.",
+    },
+    {
+      company: "Airalo",
+      title: "NOC Engineer",
+      url: "https://example.com/noc",
+      eligibility_class: "worldwide",
+      stated_pay: null,
+      description: "Also hidden.",
+    },
+  ];
+  writeJobs(roles, out);
+
+  assert.equal(readFileSync(out, "utf8"), `${JSON.stringify(roles, null, 2)}\n`);
+  assert.equal(
+    readFileSync(join(dir, "JOBS.md"), "utf8"),
+    `# Open roles
+
+Generated from the qualifying roles in \`jobs.json\`. The posting text stays in that file.
+
+2 roles at 2 companies. 1 role states pay.
+
+## Airalo
+
+- [NOC Engineer](https://example.com/noc) · worldwide
+
+## Typeform
+
+- [AI Lead](https://example.com/ai) · spain-named · 54,000–95,000 EUR/yr
+`,
+  );
+});
+
 test("fixture crawl writes jobs.json without the network", async () => {
   const out = join(mkdtempSync(join(tmpdir(), "jobs-")), "jobs.json");
   const roles = await runCrawl({
