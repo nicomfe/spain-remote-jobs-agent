@@ -11,7 +11,7 @@
     },
     "eligibility_class": null,
     "evidence": null,
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 0
   },
   {
@@ -26,7 +26,7 @@
     },
     "eligibility_class": "spain-named",
     "evidence": "Spain",
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 2
   },
   {
@@ -41,7 +41,7 @@
     },
     "eligibility_class": null,
     "evidence": null,
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 0
   },
   {
@@ -56,7 +56,7 @@
     },
     "eligibility_class": "eu-eea",
     "evidence": "Europe",
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 2
   },
   {
@@ -71,7 +71,7 @@
     },
     "eligibility_class": null,
     "evidence": null,
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 0
   },
   {
@@ -86,7 +86,7 @@
     },
     "eligibility_class": null,
     "evidence": null,
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 0
   },
   {
@@ -101,7 +101,7 @@
     },
     "eligibility_class": "spain-named",
     "evidence": "Remote Spain",
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 6
   },
   {
@@ -116,7 +116,7 @@
     },
     "eligibility_class": "worldwide",
     "evidence": "Spain",
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 1
   },
   {
@@ -131,7 +131,7 @@
     },
     "eligibility_class": null,
     "evidence": null,
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 0
   },
   {
@@ -146,7 +146,7 @@
     },
     "eligibility_class": null,
     "evidence": null,
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 0
   },
   {
@@ -161,7 +161,7 @@
     },
     "eligibility_class": null,
     "evidence": null,
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 0
   },
   {
@@ -176,7 +176,7 @@
     },
     "eligibility_class": null,
     "evidence": null,
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 0
   },
   {
@@ -191,7 +191,7 @@
     },
     "eligibility_class": "eu-eea",
     "evidence": "Remote, EMEA",
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 7
   },
   {
@@ -206,8 +206,8 @@
     },
     "eligibility_class": "spain-named",
     "evidence": "Spain",
-    "last_crawl": "2026-12-01T04:00:01.872Z",
-    "open_role_count": 11
+    "last_crawl": "2026-12-02T04:00:03.938Z",
+    "open_role_count": 8
   },
   {
     "name": "Bitmovin",
@@ -220,9 +220,9 @@
       "evidence": "hand"
     },
     "eligibility_class": "eu-eea",
-    "evidence": "EMEA Remote",
-    "last_crawl": "2026-12-01T04:00:01.872Z",
-    "open_role_count": 2
+    "evidence": "Remote - Europe",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
+    "open_role_count": 1
   },
   {
     "name": "Ledgy",
@@ -236,7 +236,7 @@
     },
     "eligibility_class": null,
     "evidence": null,
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 0
   },
   {
@@ -251,7 +251,7 @@
     },
     "eligibility_class": "spain-named",
     "evidence": "Spain",
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 4
   },
   {
@@ -266,8 +266,8 @@
     },
     "eligibility_class": "spain-named",
     "evidence": "Spain",
-    "last_crawl": "2026-12-01T04:00:01.872Z",
-    "open_role_count": 38
+    "last_crawl": "2026-12-02T04:00:03.938Z",
+    "open_role_count": 42
   },
   {
     "name": "PostHog",
@@ -281,7 +281,7 @@
     },
     "eligibility_class": "eu-eea",
     "evidence": "EMEA Remote",
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 1
   },
   {
@@ -296,7 +296,7 @@
     },
     "eligibility_class": "eu-eea",
     "evidence": "Europe",
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 10
   },
   {
@@ -311,7 +311,7 @@
     },
     "eligibility_class": null,
     "evidence": null,
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 0
   },
   {
@@ -326,7 +326,7 @@
     },
     "eligibility_class": "spain-named",
     "evidence": "Spain",
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 2
   },
   {
@@ -341,8 +341,8 @@
     },
     "eligibility_class": "eu-eea",
     "evidence": "Europe",
-    "last_crawl": "2026-12-01T04:00:01.872Z",
-    "open_role_count": 11
+    "last_crawl": "2026-12-02T04:00:03.938Z",
+    "open_role_count": 10
   },
   {
     "name": "LangChain",
@@ -356,7 +356,7 @@
     },
     "eligibility_class": null,
     "evidence": null,
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 0
   },
   {
@@ -371,7 +371,7 @@
     },
     "eligibility_class": "eu-eea",
     "evidence": "Europe",
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 1
   },
   {
@@ -386,7 +386,7 @@
     },
     "eligibility_class": "spain-named",
     "evidence": "Spain",
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 2
   },
   {
@@ -401,7 +401,7 @@
     },
     "eligibility_class": "eu-eea",
     "evidence": "Europe",
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 5
   },
   {
@@ -416,7 +416,7 @@
     },
     "eligibility_class": "spain-named",
     "evidence": "Spain",
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 1
   },
   {
@@ -431,7 +431,7 @@
     },
     "eligibility_class": "spain-named",
     "evidence": "Spain",
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 5
   },
   {
@@ -446,7 +446,7 @@
     },
     "eligibility_class": "eu-eea",
     "evidence": "Remote EMEA",
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 4
   },
   {
@@ -461,7 +461,7 @@
     },
     "eligibility_class": "eu-eea",
     "evidence": "Remote - EMEA",
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 1
   },
   {
@@ -476,7 +476,7 @@
     },
     "eligibility_class": "spain-named",
     "evidence": "Spain",
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 3
   },
   {
@@ -491,7 +491,7 @@
     },
     "eligibility_class": "spain-named",
     "evidence": "Spain",
-    "last_crawl": "2026-12-01T04:00:01.872Z",
+    "last_crawl": "2026-12-02T04:00:03.938Z",
     "open_role_count": 2
   }
 ]

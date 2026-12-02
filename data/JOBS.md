@@ -2,15 +2,12 @@
 
 Generated from the qualifying roles in `jobs.json`. The posting text stays in that file.
 
-121 roles at 22 companies. 45 roles state pay.
+120 roles at 22 companies. 41 roles state pay.
 
 ## Airalo
 
-- [Android Developer](https://jobs.lever.co/airalo/92030e79-194f-4600-b28e-95b57ceb0a0b) · worldwide · 74,800–112,200 GBP/yr
 - [Core Network Lead, Run Team](https://jobs.lever.co/airalo/5b443ca9-32cb-4e0a-983f-1e1613e59b44) · spain-named · 76,800–115,200 EUR/yr
 - [Global Key Accounts Director](https://jobs.lever.co/airalo/20dd3a57-8070-42bb-90e4-88f7e650076d) · spain-named · 96,800–145,200 GBP/yr
-- [NOC Engineer Level 2](https://jobs.lever.co/airalo/1d8a3280-48ac-4549-ab32-fd6691fcedfd) · spain-named · 48,000–72,000 EUR/yr
-- [NOC Incident Manager](https://jobs.lever.co/airalo/64abc8bf-e020-4f9b-88db-d05bedd149a0) · spain-named · 53,200–79,800 EUR/yr
 - [Procurement Director](https://jobs.lever.co/airalo/45900686-0e11-464b-bb47-8380ba51c0df) · spain-named · 76,800–115,200 GBP/yr
 - [Senior Analytics Engineer, Finance](https://jobs.lever.co/airalo/5cd064bf-0d97-45d3-920b-64efc9ed40bd) · spain-named · 74,800–112,200 GBP/yr
 - [Senior Data Analyst, Marketing Measurement](https://jobs.lever.co/airalo/bfe914e7-7cd2-4dc5-93db-493e8d9f5d7d) · spain-named · 64,000–96,000 GBP/yr
@@ -30,7 +27,6 @@ Generated from the qualifying roles in `jobs.json`. The posting text stays in th
 
 ## Bitmovin
 
-- [Director, Sales & Key Accounts, EMEA](https://job-boards.greenhouse.io/embed/job_app?for=bitmovin&token=8902853002) · eu-eea
 - [Senior Product Marketing Manager](https://job-boards.greenhouse.io/embed/job_app?for=bitmovin&token=8929719002) · eu-eea
 
 ## Chainguard
@@ -110,23 +106,27 @@ Generated from the qualifying roles in `jobs.json`. The posting text stays in th
 
 - [Account Executive Talent Pool EMEA](https://jobs.ashbyhq.com/n8n/37db5b59-e888-460a-b4ad-9c4b974d854f) · spain-named
 - [Deal Desk Manager](https://jobs.ashbyhq.com/n8n/e61a7d43-0383-464a-b401-11dadc093e5f) · spain-named
+- [Digital Programs and Webinar Manager](https://jobs.ashbyhq.com/n8n/6f3802ee-d01f-4009-8076-12e266d49ccf) · spain-named
 - [Engineering Manager | Remote | Europe](https://jobs.ashbyhq.com/n8n/2ac306a9-1d24-4b19-8261-32902b7dd423) · spain-named · 108,600–149,300 EUR/yr
 - [Enterprise Account Executive DACH (Remote DACH)](https://jobs.ashbyhq.com/n8n/f16af9d9-2c3e-4eed-98cc-4b25277e44e8) · spain-named
 - [Enterprise Account Executive South (Remote South)](https://jobs.ashbyhq.com/n8n/061c8190-1dbc-4245-9703-31ab2ae1818c) · spain-named
 - [Enterprise Account Executive, Major Accounts (DACH)](https://jobs.ashbyhq.com/n8n/6a343c1a-029e-420b-93f3-c4b547780629) · spain-named
 - [Enterprise Account Executive, Major Accounts (Europe - South)](https://jobs.ashbyhq.com/n8n/804c5b7b-e9fe-45ab-aaa5-2b2f0800c2e1) · spain-named
+- [Enterprise Content Marketing Manager (Remote Europe)](https://jobs.ashbyhq.com/n8n/df0b781c-f796-403c-809f-257fc6976d68) · spain-named
 - [Forward Deployed Engineer - EMEA](https://jobs.ashbyhq.com/n8n/c9fc97fa-a473-4133-b3cb-502785649ecd) · spain-named
 - [Group Product Manager - AI Experience](https://jobs.ashbyhq.com/n8n/e59937c7-8c6b-4023-83df-7f755accf6f7) · spain-named · 124,500–196,900 EUR/yr
 - [GTM Engineer](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) · spain-named
 - [Head of Demand Generation](https://jobs.ashbyhq.com/n8n/d25034a8-b0be-4c2d-bffe-194b7caff736) · spain-named
 - [Head of Enterprise Product](https://jobs.ashbyhq.com/n8n/cc5ce6e0-5d50-4cfd-a522-4304dc09d29b) · spain-named
+- [Head of Field & Partner Marketing (Remote Europe / East Coast)](https://jobs.ashbyhq.com/n8n/d17fc35f-9b66-412c-b2f1-a2e0c48eeccf) · spain-named
 - [Head of Global Enterprise Renewals (EMEA - Remote)](https://jobs.ashbyhq.com/n8n/3d7b16dc-f9c2-4d3e-bac5-83abc21d8b48) · spain-named
 - [Head of Product Design](https://jobs.ashbyhq.com/n8n/eee6e2dc-c565-4cef-adee-a054b59b1c28) · spain-named · 125,000–271,900 EUR/yr
+- [Integrated Campaigns Manager](https://jobs.ashbyhq.com/n8n/f588077b-77f2-40cc-9e62-d961ef547817) · spain-named
 - [Internal Context Engineer](https://jobs.ashbyhq.com/n8n/d16d63fa-2198-4bde-8b00-b8bf30f19644) · spain-named · 65,500–103,600 EUR/yr
 - [Lead Deployment Strategist - EMEA](https://jobs.ashbyhq.com/n8n/b3d7abe0-8766-4a75-9018-2f38cabe01c0) · spain-named
 - [Low-touch Customer Success Manager (Remote - EMEA)](https://jobs.ashbyhq.com/n8n/588577b5-f7c6-4b46-9f07-4250000a40ed) · spain-named
 - [Manager, Customer Success (Remote - EMEA)](https://jobs.ashbyhq.com/n8n/240f952d-fa35-4268-b84e-c5697024dab8) · spain-named
-- [Mid-Market Sales Leader EMEA (Remote)](https://jobs.ashbyhq.com/n8n/69d7e8c9-84ce-40e3-b3c5-0ba04ab1bdd3) · spain-named
+- [Partner Delivery Manager | Remote | Europe](https://jobs.ashbyhq.com/n8n/01d9f6ac-4bc2-410d-aa2e-0bc7d471c210) · spain-named
 - [Senior Customer Success Manager - German Speaking (Remote)](https://jobs.ashbyhq.com/n8n/42792a93-7090-40b1-a2fe-632ad230c08c) · spain-named
 - [Senior Legal Counsel, Product](https://jobs.ashbyhq.com/n8n/cc7a3cf6-44ea-4a49-9a0b-f929dea2a0d7) · spain-named
 - [Senior Partner Marketing Manager - Agency](https://jobs.ashbyhq.com/n8n/343e9c53-f22c-496b-a26e-46f9f6bb418d) · spain-named
@@ -153,8 +153,8 @@ Generated from the qualifying roles in `jobs.json`. The posting text stays in th
 
 ## Pleo
 
+- [Fraud Analyst](https://jobs.ashbyhq.com/pleo/19b7ebc6-18ca-4340-9346-c9cd4746c03f) · spain-named
 - [Staff Analytics Engineer](https://jobs.ashbyhq.com/pleo/f7088170-f17d-4eb1-b6e8-cb947d2bb769) · spain-named
-- [Staff Software Engineer](https://jobs.ashbyhq.com/pleo/8a9edc9a-32f1-4bf0-b017-d12f691850fe) · spain-named
 
 ## PostHog
 
@@ -174,7 +174,6 @@ Generated from the qualifying roles in `jobs.json`. The posting text stays in th
 
 ## RevenueCat
 
-- [Developer Support Engineer](https://jobs.ashbyhq.com/revenuecat/edcc931f-acd1-49ee-9b58-207cdcf31b43) · eu-eea · 118,000 USD/yr
 - [Head of Customer Growth](https://jobs.ashbyhq.com/revenuecat/40a49a4f-962f-4a38-85b1-4dbc5082f4b1) · eu-eea · 259,000 USD/yr
 - [Head of Sales](https://jobs.ashbyhq.com/revenuecat/43196e25-6385-4087-a842-39002a4e9cf3) · eu-eea · 363,000 USD/yr
 - [Product Expert](https://jobs.ashbyhq.com/revenuecat/cdf67b07-fc4d-47d9-a68b-ad550a904107) · eu-eea · 133,000 USD/yr
