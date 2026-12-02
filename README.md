@@ -40,7 +40,7 @@ Discovery starts from a **hand list**. Companies kept with `"via": "hand"` stay 
 
 | Place | Role |
 |-------|------|
-| `lib/ats/` | Generic ATS adapters (Greenhouse, Ashby, Lever, Teamtailor, and unused big-company adapters). Keep/drop of Spain-employable roles sits outside them. |
+| `lib/ats/` | Startup ATS adapters (Greenhouse, Ashby, Lever, Teamtailor, Recruitee). Keep/drop of Spain-employable roles sits outside them. |
 | `lib/spain-employable.js` | Spain-employable judge: keep a role with an eligibility class and evidence, or drop it. |
 | `lib/directory.js` | Startup gate, strike-off, exclusion list, and published Directory records. |
 | `scripts/crawl.mjs` | Crawl kept Directory boards into `data/jobs.json` (qualifying roles only), refresh `data/JOBS.md`, and refresh `data/directory.json`. |
