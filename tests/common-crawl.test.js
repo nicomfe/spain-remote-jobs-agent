@@ -48,7 +48,7 @@ const struckHand = {
   hq_country: "US",
   via: "hand",
   startup_gate: { evidence: "hand" },
-  strike_off: "no",
+  recheck: "no",
 };
 
 function contactKeys(value, path = "") {
@@ -158,7 +158,7 @@ test("a company marked via hand stays", async () => {
   assert.deepEqual(hand.startup_gate, { evidence: "hand" });
 });
 
-test("the run writes the same directory and leaves strike-offs off", async () => {
+test("the run writes the same directory and leaves a recheck of no off", async () => {
   const { directory, roles, crawled } = await runDiscovery();
   const out = mkdtempSync(join(tmpdir(), "cc-discover-"));
   writeJobs(roles, join(out, "jobs.json"));

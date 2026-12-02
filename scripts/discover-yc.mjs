@@ -1,5 +1,5 @@
 // Discovery: YC companies with an ATS board and a qualifying role join
-// the public directory. Startup gate, strike-off, and exclusion stay in
+// the public directory. Startup gate, recheck, and exclusion stay in
 // lib/directory.js. Adapters stay generic.
 //
 //     node scripts/discover-yc.mjs --fixture-dir tests/fixtures/yc

@@ -1,6 +1,6 @@
 // Discovery: Wellfound companies with an ATS board, a known headcount under
 // the cap, and a qualifying role join the public directory. Startup gate,
-// strike-off, and exclusion stay in lib/directory.js.
+// recheck, and exclusion stay in lib/directory.js.
 //
 //     node scripts/discover-wellfound.mjs --fixture-dir tests/fixtures/wellfound
 //     node scripts/discover-wellfound.mjs --live --catalog path/to/wellfound.json

@@ -43,7 +43,7 @@ const struckHand = {
   hq_country: "US",
   via: "hand",
   startup_gate: { evidence: "hand" },
-  strike_off: "no",
+  recheck: "no",
 };
 
 function contactKeys(value, path = "") {
@@ -124,7 +124,7 @@ test("a consultancy, a bank, or a subsidiary stays out", async () => {
   assert.equal(names.includes("Sub Co"), false);
 });
 
-test("a hand strike-off is not put back", async () => {
+test("a hand recheck is not put back", async () => {
   const { directory, crawled } = await runDiscovery();
   assert.equal(directory.some((company) => company.domain === "struck-yc.example"), false);
   assert.equal(crawled.some((company) => company.board === "struck-yc"), false);

@@ -26,9 +26,9 @@ The second gate is a **Qualifying role**: an open role that is **Spain-employabl
 | Crawl | A pass over the boards of companies already kept on the Directory. |
 | Agent | Find roles, see why a startup is listed, apply only after a yes, at most 3 messages a day, with hiring contacts kept private. Apply is not hosted on the public MCP. |
 
-## Hand companies and strike-off
+## Hand companies and recheck
 
-Discovery starts from a **hand list**. Companies kept with `"via": "hand"` stay on the Directory through a stretch with no qualifying role. A **Strike-off** is a hand decision that a company leaves: `"no"` for good, or a date to recheck.
+Discovery starts from a **hand list**. Companies kept with `"via": "hand"` stay on the Directory through a stretch with no qualifying role. A **Recheck** is a hand decision that a company leaves: `"no"` for good, or a date to judge it again.
 
 ## Where startups are found
 
@@ -42,7 +42,7 @@ Discovery starts from a **hand list**. Companies kept with `"via": "hand"` stay 
 |-------|------|
 | `lib/ats/` | Startup ATS adapters (Greenhouse, Ashby, Lever, Teamtailor, Recruitee). Keep/drop of Spain-employable roles sits outside them. |
 | `lib/spain-employable.js` | Spain-employable judge: keep a role with an eligibility class and evidence, or drop it. |
-| `lib/directory.js` | Startup gate, strike-off, exclusion list, and published Directory records. |
+| `lib/directory.js` | Startup gate, recheck, exclusion list, and published Directory records. |
 | `scripts/crawl.mjs` | Crawl kept Directory boards into `data/jobs.json` (qualifying roles only), refresh `data/JOBS.md`, and refresh `data/directory.json`. |
 | `scripts/private_data.sh` | Encrypt contacts, cursors, and headcount notes into the private repo. The local ciphertext checkout is the sibling directory `spain-remote-jobs-agent-data`. `jobs.json` and `directory.json` stay here. |
 | `data/` | Published JSON (`directory.json`, `jobs.json`), the generated role list (`JOBS.md`), and the hand seed (`hand.json`, no contacts). |

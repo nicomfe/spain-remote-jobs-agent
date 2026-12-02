@@ -1,6 +1,6 @@
 // Discovery: Common Crawl boards of Greenhouse, Ashby, Lever, or Teamtailor
 // join the public directory when headcount is known and under the cap and a
-// role qualifies. Startup gate, strike-off, and exclusion stay in
+// role qualifies. Startup gate, recheck, and exclusion stay in
 // lib/directory.js. Adapters stay generic.
 //
 //     node scripts/discover-cc.mjs --fixture-dir tests/fixtures/cc

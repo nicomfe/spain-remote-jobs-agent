@@ -9,7 +9,7 @@ import {
   companiesToCrawl,
   eligibleForCrawl,
   excludedKind,
-  isStruckOff,
+  recheckBlocks,
   keepAfterCrawl,
   publishDirectory,
   startupGate,
@@ -106,18 +106,18 @@ test("via hand stays on the directory with zero qualifying roles", () => {
   assert.equal(records[0].via, "hand");
 });
 
-test("strike-off of no is permanent; a date rechecks on or after that day", () => {
-  assert.equal(isStruckOff("no", now), true);
-  assert.equal(isStruckOff("2099-01-01", now), true);
-  assert.equal(isStruckOff("2020-01-01", now), false);
-  assert.equal(isStruckOff("2026-11-24", now), false);
-  assert.equal(isStruckOff(null, now), false);
+test("recheck of no is permanent; a date lets the company back on or after that day", () => {
+  assert.equal(recheckBlocks("no", now), true);
+  assert.equal(recheckBlocks("2099-01-01", now), true);
+  assert.equal(recheckBlocks("2020-01-01", now), false);
+  assert.equal(recheckBlocks("2026-11-24", now), false);
+  assert.equal(recheckBlocks(null, now), false);
 });
 
-test("the next run leaves a struck-off company off", () => {
-  const struckNo = { ...cabify, name: "Gone", board: "gone", strike_off: "no" };
-  const struckFuture = { ...cabify, name: "Later", board: "later", strike_off: "2099-06-01" };
-  const struckPast = { ...cabify, name: "Back", board: "cabify", strike_off: "2020-01-01" };
+test("the next run leaves a company with recheck off", () => {
+  const struckNo = { ...cabify, name: "Gone", board: "gone", recheck: "no" };
+  const struckFuture = { ...cabify, name: "Later", board: "later", recheck: "2099-06-01" };
+  const struckPast = { ...cabify, name: "Back", board: "cabify", recheck: "2020-01-01" };
   const seed = [struckNo, struckFuture, struckPast, quietHand];
   const crawlable = companiesToCrawl(seed, now);
   assert.deepEqual(crawlable.map((company) => company.name), ["Back", "Quiet Hand"]);
@@ -152,7 +152,7 @@ test("hand crawl rewrites jobs.json to qualifying roles from fixtures", async ()
     cabify,
     acme,
     quietHand,
-    { ...cabify, name: "Struck", board: "struck", strike_off: "no" },
+    { ...cabify, name: "Struck", board: "struck", recheck: "no" },
     { ...quietHand, name: "Bank Co", domain: "bank.example", board: "bank-co", kind: "bank" },
   ];
   const { roles, directory, crawled } = await crawlHandDirectory({

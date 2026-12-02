@@ -48,9 +48,9 @@ _Avoid_: HTML, job body
 A company a person put on the directory (`via: hand`). It stays through a stretch with no qualifying role.
 _Avoid_: seed, manual entry
 
-**Strike-off**:
+**Recheck**:
 A hand decision that a company leaves the directory: `no` for good, or a date after which it may be judged again.
-_Avoid_: ban, block
+_Avoid_: strike-off, ban, block
 
 **Crawl**:
 A pass over the boards of companies already on the directory.
