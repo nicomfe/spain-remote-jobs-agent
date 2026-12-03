@@ -57,7 +57,7 @@ A pass over the boards of companies already on the directory.
 _Avoid_: discovery, scrape
 
 **Discovery**:
-A pass that looks for companies not yet on the directory, in order: the hand list, YC, Common Crawl, Wellfound.
+A pass that looks for companies not yet on the directory, in order: the hand list, YC, Common Crawl.
 _Avoid_: crawl
 
 **Hiring contact**:

@@ -5,7 +5,6 @@ import { dirname, join } from "node:path";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
 import { loadCcCatalog, loadCcIndex } from "../lib/common-crawl.js";
-import { fetchWellfound, loadWellfoundCatalog } from "../lib/wellfound.js";
 import { loadYcCatalog } from "../lib/yc.js";
 import {
   discover,
@@ -43,7 +42,6 @@ async function runFixtureDiscovery(seed = [cabify]) {
       ycCatalog: loadYcCatalog(join(fixtureDir, "yc/companies.json")),
       ccHits: loadCcIndex(join(fixtureDir, "cc/index.json")),
       ccCatalog: loadCcCatalog(join(fixtureDir, "cc/companies.json")),
-      wellfoundCatalog: loadWellfoundCatalog(join(fixtureDir, "wellfound/companies.json")),
       now,
       lastCrawl,
       fixtureDir,
@@ -89,11 +87,9 @@ test("a scheduled run rediscovers boards, re-judges eligibility, and updates the
   assert.equal(typeof qualifier.eligibility_class, "string");
   assert.ok(typeof qualifier.evidence === "string" && qualifier.evidence.length > 0);
   assert.ok(directory.some((company) => company.name === "Small Co"));
-  assert.ok(directory.some((company) => company.name === "WF Qualifier"));
   assert.equal(directory.find((company) => company.domain === "cabify.com")?.via, "hand");
   assert.ok(jobs.some((role) => role.board === "qualifier"));
   assert.ok(jobs.some((role) => role.board === "smallco"));
-  assert.ok(jobs.some((role) => role.board === "wf-qualifier"));
   assert.deepEqual(issues, []);
   assert.deepEqual(committed, [["data/jobs.json", "data/directory.json", "data/JOBS.md"]]);
 });
@@ -104,28 +100,6 @@ test("the run covers YC and Common Crawl", async () => {
   assert.ok(directory.some((company) => company.via === "headcount" && company.name === "Small Co"));
   assert.ok(crawled.some((company) => company.via === "yc"));
   assert.ok(crawled.some((company) => company.via === "headcount"));
-});
-
-test("the scheduled run also fetches Wellfound", async () => {
-  const previous = globalThis.fetch;
-  globalThis.fetch = async () => {
-    throw new Error("network disabled in tests");
-  };
-  try {
-    const seeds = await fetchWellfound({
-      records: loadWellfoundCatalog(join(fixtureDir, "wellfound/companies.json")),
-    });
-    assert.ok(seeds.some((company) => company.name === "WF Qualifier" && company.via === "wellfound"));
-  } finally {
-    globalThis.fetch = previous;
-  }
-
-  const { directory, crawled } = await runFixtureDiscovery();
-  const record = directory.find((company) => company.name === "WF Qualifier");
-  assert.ok(record);
-  assert.equal(record.via, "wellfound");
-  assert.ok(crawled.some((company) => company.via === "wellfound" && company.board === "wf-qualifier"));
-  assert.equal(directory.filter((company) => company.domain === "cabify.com").length, 1);
 });
 
 test("the droplet schedule is twice a month and invokes discovery, not GitHub Actions", () => {

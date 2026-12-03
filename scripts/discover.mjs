@@ -1,4 +1,4 @@
-// Twice-monthly discovery: rediscover YC, Common Crawl, and Wellfound boards,
+// Twice-monthly discovery: rediscover YC and Common Crawl boards,
 // re-judge eligibility, and rewrite the public directory.
 // The droplet cron calls this with --live. Tests pass --fixture-dir.
 // Actions does not crawl or discover.
@@ -6,7 +6,6 @@
 import { spawnSync } from "node:child_process";
 import { dirname, isAbsolute, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { fetchWellfound, mergeWellfoundSeeds } from "../lib/wellfound.js";
 import { sanitizeIssueBody } from "./daily-crawl.mjs";
 import {
   DEFAULT_DIRECTORY,
@@ -17,7 +16,6 @@ import {
   writeJobs,
 } from "./crawl.mjs";
 import { discoverCc, loadCatalog as loadCcCatalog, loadIndex as loadCcIndex } from "./discover-cc.mjs";
-import { discoverWellfound, loadWellfoundRows } from "./discover-wellfound.mjs";
 import { discoverYc, loadCatalog as loadYcCatalog } from "./discover-yc.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -41,7 +39,6 @@ export function parseArgs(argv) {
     ycCatalog: null,
     ccCatalog: null,
     ccIndex: null,
-    wellfoundCatalog: null,
     out: DEFAULT_OUT,
     directoryOut: DEFAULT_DIRECTORY,
     seed: DEFAULT_SEED,
@@ -59,7 +56,6 @@ export function parseArgs(argv) {
     else if (token === "--yc-catalog") args.ycCatalog = next();
     else if (token === "--cc-catalog") args.ccCatalog = next();
     else if (token === "--cc-index") args.ccIndex = next();
-    else if (token === "--wellfound-catalog") args.wellfoundCatalog = next();
     else if (token === "--catalog") args.ycCatalog = next();
     else if (token === "--out") args.out = next();
     else if (token === "--directory-out") args.directoryOut = next();
@@ -121,7 +117,6 @@ export async function discover({
   ycCatalog,
   ccHits,
   ccCatalog = [],
-  wellfoundCatalog,
   now = new Date(),
   lastCrawl = now.toISOString(),
   fixtureDir = null,
@@ -129,7 +124,6 @@ export async function discover({
 } = {}) {
   const ycDir = sourceDir(fixtureDir, "yc");
   const ccDir = sourceDir(fixtureDir, "cc");
-  const wellfoundDir = sourceDir(fixtureDir, "wellfound");
 
   const yc = await discoverYc({
     catalog: ycCatalog,
@@ -149,28 +143,10 @@ export async function discover({
     live,
   });
 
-  let wellfoundRows = wellfoundCatalog;
-  if (!wellfoundRows && wellfoundDir) {
-    wellfoundRows = await loadWellfoundRows({ fixtureDir: wellfoundDir, live: false }, ROOT);
-  }
-  const wellfoundSeeds = await fetchWellfound({
-    records: wellfoundRows,
-    live: live && !wellfoundRows,
-  });
-  const wellfoundSeed = mergeWellfoundSeeds(unionByDomain(seed, yc.directory, cc.directory), wellfoundSeeds);
-  const wellfound = await discoverWellfound({
-    catalog: wellfoundRows ?? wellfoundSeeds,
-    seed: wellfoundSeed,
-    now,
-    lastCrawl,
-    fixtureDir: wellfoundDir,
-    live,
-  });
-
   return {
-    roles: unionRoles(yc.roles, cc.roles, wellfound.roles),
-    directory: unionByDomain(yc.directory, cc.directory, wellfound.directory),
-    crawled: [...yc.crawled, ...cc.crawled, ...wellfound.crawled],
+    roles: unionRoles(yc.roles, cc.roles),
+    directory: unionByDomain(yc.directory, cc.directory),
+    crawled: [...yc.crawled, ...cc.crawled],
   };
 }
 
@@ -228,7 +204,6 @@ export async function runDiscover({
     const fixtureRoot = args.fixtureDir ? resolvePath(args.fixtureDir, root) : null;
     const ycDir = sourceDir(fixtureRoot, "yc");
     const ccDir = sourceDir(fixtureRoot, "cc");
-    const wellfoundDir = sourceDir(fixtureRoot, "wellfound");
     const seed = Array.isArray(args.seed)
       ? args.seed
       : loadSeed(isAbsolute(args.seed) ? args.seed : join(root, args.seed));
@@ -245,17 +220,12 @@ export async function runDiscover({
       { live: args.live, fixtureDir: ccDir, catalog: args.ccCatalog },
       root,
     );
-    const wellfoundCatalog = await loadWellfoundRows(
-      { live: args.live, fixtureDir: wellfoundDir, catalog: args.wellfoundCatalog },
-      root,
-    );
 
     const { roles, directory } = await discover({
       seed,
       ycCatalog,
       ccHits,
       ccCatalog,
-      wellfoundCatalog,
       fixtureDir: fixtureRoot,
       live: args.live,
     });

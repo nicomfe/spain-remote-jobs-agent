@@ -1,5 +1,5 @@
 #!/bin/sh
-# Droplet cron entry: twice-monthly discovery of YC, Common Crawl, and Wellfound.
+# Droplet cron entry: twice-monthly discovery of YC and Common Crawl.
 # Dev does not run this. CRAWL_OPEN_ISSUE=1 opens a GitHub issue on failure.
 set -eu
 cd "$(dirname "$0")/.."

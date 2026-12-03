@@ -32,7 +32,7 @@ Discovery starts from a **hand list**. Companies kept with `"via": "hand"` stay 
 
 ## Where startups are found
 
-**Discovery** looks for companies not yet on the Directory, in order: a hand list, then YC, then Common Crawl boards with a known headcount under a cap, then Wellfound. The cap is 200.
+**Discovery** looks for companies not yet on the Directory, in order: a hand list, then YC, then Common Crawl boards with a known headcount under a cap. The cap is 200.
 
 **Crawl** is a later pass over the boards of companies already on the Directory. It is not Discovery.
 
