@@ -109,27 +109,122 @@ export async function loadCatalog(args, root = ROOT) {
   return [];
 }
 
-async function fetchLiveIndex() {
+const INDEX_ATTEMPTS = 3;
+const INDEX_BACKOFF_MS = 4000;
+
+function realSleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+function cdxQuery(cdx, hostQuery, extra) {
+  const query = new URL(cdx);
+  query.searchParams.set("url", hostQuery);
+  query.searchParams.set("output", "json");
+  query.searchParams.set("fl", "url,urlkey");
+  query.searchParams.set("filter", "status:200");
+  for (const [key, value] of Object.entries(extra)) query.searchParams.set(key, value);
+  return query;
+}
+
+function warnIndexHost(hostQuery, status) {
+  console.warn(`Common Crawl index fetch failed for ${hostQuery}: ${status}`);
+}
+
+function pagesFromText(text) {
+  const trimmed = text.trim();
+  const source = trimmed.startsWith("{")
+    ? trimmed
+    : text.split("\n").map((line) => line.trim()).find((line) => line.startsWith("{"));
+  if (!source) return null;
+  try {
+    const body = JSON.parse(source);
+    if (Number.isInteger(body?.pages) && body.pages > 0) return { pages: body.pages };
+  } catch {
+    return null;
+  }
+  return null;
+}
+
+function hitsFromText(text) {
+  const hits = [];
+  for (const raw of text.split("\n")) {
+    const line = raw.trim();
+    if (!line.startsWith("{")) continue;
+    try {
+      hits.push(JSON.parse(line));
+    } catch {
+      return null;
+    }
+  }
+  return hits.length > 0 ? { hits } : null;
+}
+
+async function fetchCdxRequest(url, hostQuery, fetch, sleep, parse) {
+  let backoff = INDEX_BACKOFF_MS;
+  let status = 0;
+  for (let attempt = 1; attempt <= INDEX_ATTEMPTS; attempt += 1) {
+    const response = await fetch(url, { headers: { "User-Agent": UA } });
+    status = response.status;
+    if (status === 404) return { empty: true };
+    const retryableStatus = status === 429 || status >= 500;
+    if (retryableStatus || !response.ok) {
+      if (retryableStatus && attempt < INDEX_ATTEMPTS) {
+        await sleep(backoff);
+        backoff *= 2;
+        continue;
+      }
+      warnIndexHost(hostQuery, status);
+      return { failed: true, status };
+    }
+    const parsed = parse(await response.text());
+    if (parsed != null) return parsed;
+    if (attempt < INDEX_ATTEMPTS) {
+      await sleep(backoff);
+      backoff *= 2;
+      continue;
+    }
+    warnIndexHost(hostQuery, status);
+    return { failed: true, status };
+  }
+  warnIndexHost(hostQuery, status);
+  return { failed: true, status };
+}
+
+export async function fetchLiveIndex({ fetch = globalThis.fetch, sleep = realSleep } = {}) {
   const response = await fetch(CC_COLLINFO, { headers: { "User-Agent": UA } });
   if (!response.ok) throw new Error(`Common Crawl collinfo fetch failed: ${response.status}`);
   const collections = await response.json();
   const cdx = collections[0]?.["cdx-api"] || collections[0]?.cdx_api;
   if (!cdx) throw new Error("Common Crawl collinfo had no cdx-api");
   const hits = [];
-  for (const url of CC_HOST_QUERIES) {
-    const query = new URL(cdx);
-    query.searchParams.set("url", url);
-    query.searchParams.set("output", "json");
-    query.searchParams.set("fl", "url,urlkey");
-    query.searchParams.set("filter", "status:200");
-    query.searchParams.set("limit", "400");
-    const page = await fetch(query, { headers: { "User-Agent": UA } });
-    if (!page.ok) throw new Error(`Common Crawl index fetch failed: ${page.status}`);
-    const text = await page.text();
-    for (const line of text.split("\n").filter(Boolean)) {
-      hits.push(JSON.parse(line));
+  let succeeded = 0;
+  for (const hostQuery of CC_HOST_QUERIES) {
+    const counted = await fetchCdxRequest(
+      cdxQuery(cdx, hostQuery, { showNumPages: "true" }),
+      hostQuery,
+      fetch,
+      sleep,
+      pagesFromText,
+    );
+    if (counted.empty) {
+      succeeded += 1;
+      continue;
+    }
+    if (counted.failed) continue;
+    succeeded += 1;
+    for (let page = 0; page < counted.pages; page += 1) {
+      const result = await fetchCdxRequest(
+        cdxQuery(cdx, hostQuery, { page: String(page) }),
+        hostQuery,
+        fetch,
+        sleep,
+        hitsFromText,
+      );
+      if (result.empty || result.failed || !result.hits) continue;
+      hits.push(...result.hits);
     }
   }
+  if (succeeded === 0) throw new Error("Common Crawl index fetch failed");
   return hits;
 }
 
