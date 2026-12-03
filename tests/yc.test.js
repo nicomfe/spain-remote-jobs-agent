@@ -11,6 +11,7 @@ import {
 } from "../lib/directory.js";
 import { loadYcCatalog, toYcSeed } from "../lib/yc.js";
 import {
+  YC_COMPANIES_URL,
   discoverYc,
   parseArgs,
   writeDirectory,
@@ -173,6 +174,10 @@ test("fixture discovery does not use the network", async () => {
   } finally {
     globalThis.fetch = previous;
   }
+});
+
+test("live YC catalog URL is the yc-oss all companies endpoint", () => {
+  assert.equal(YC_COMPANIES_URL, "https://yc-oss.github.io/api/companies/all.json");
 });
 
 test("discover-yc requires --live or --fixture-dir", () => {

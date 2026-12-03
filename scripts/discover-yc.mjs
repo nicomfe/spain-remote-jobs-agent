@@ -26,7 +26,7 @@ import {
 } from "./crawl.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const YC_COMPANIES_URL = "https://yc-oss.github.io/api/companies.json";
+export const YC_COMPANIES_URL = "https://yc-oss.github.io/api/companies/all.json";
 
 export { writeDirectory, writeJobs };
 
