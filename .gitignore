@@ -24,3 +24,5 @@ yarn-error.log*
 /sent.json
 # Local AI runtime state
 .atl/
+
+docs/
