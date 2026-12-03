@@ -2,7 +2,7 @@
 
 Generated from the qualifying roles in `jobs.json`. The posting text stays in that file.
 
-120 roles at 22 companies. 41 roles state pay.
+119 roles at 22 companies. 41 roles state pay.
 
 ## Airalo
 
@@ -105,12 +105,13 @@ Generated from the qualifying roles in `jobs.json`. The posting text stays in th
 ## n8n
 
 - [Account Executive Talent Pool EMEA](https://jobs.ashbyhq.com/n8n/37db5b59-e888-460a-b4ad-9c4b974d854f) · spain-named
+- [Customer Success Programs & Enablement Manager](https://jobs.ashbyhq.com/n8n/85792d42-b352-4b43-bf54-0945206c319f) · spain-named
 - [Deal Desk Manager](https://jobs.ashbyhq.com/n8n/e61a7d43-0383-464a-b401-11dadc093e5f) · spain-named
 - [Digital Programs and Webinar Manager](https://jobs.ashbyhq.com/n8n/6f3802ee-d01f-4009-8076-12e266d49ccf) · spain-named
 - [Engineering Manager | Remote | Europe](https://jobs.ashbyhq.com/n8n/2ac306a9-1d24-4b19-8261-32902b7dd423) · spain-named · 108,600–149,300 EUR/yr
 - [Enterprise Account Executive DACH (Remote DACH)](https://jobs.ashbyhq.com/n8n/f16af9d9-2c3e-4eed-98cc-4b25277e44e8) · spain-named
 - [Enterprise Account Executive South (Remote South)](https://jobs.ashbyhq.com/n8n/061c8190-1dbc-4245-9703-31ab2ae1818c) · spain-named
-- [Enterprise Account Executive, Major Accounts (DACH)](https://jobs.ashbyhq.com/n8n/6a343c1a-029e-420b-93f3-c4b547780629) · spain-named
+- [Enterprise Account Executive, Major Accounts (DACH - Remote Europe)](https://jobs.ashbyhq.com/n8n/6a343c1a-029e-420b-93f3-c4b547780629) · spain-named
 - [Enterprise Account Executive, Major Accounts (Europe - South)](https://jobs.ashbyhq.com/n8n/804c5b7b-e9fe-45ab-aaa5-2b2f0800c2e1) · spain-named
 - [Enterprise Content Marketing Manager (Remote Europe)](https://jobs.ashbyhq.com/n8n/df0b781c-f796-403c-809f-257fc6976d68) · spain-named
 - [Forward Deployed Engineer - EMEA](https://jobs.ashbyhq.com/n8n/c9fc97fa-a473-4133-b3cb-502785649ecd) · spain-named
@@ -118,9 +119,10 @@ Generated from the qualifying roles in `jobs.json`. The posting text stays in th
 - [GTM Engineer](https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d) · spain-named
 - [Head of Demand Generation](https://jobs.ashbyhq.com/n8n/d25034a8-b0be-4c2d-bffe-194b7caff736) · spain-named
 - [Head of Enterprise Product](https://jobs.ashbyhq.com/n8n/cc5ce6e0-5d50-4cfd-a522-4304dc09d29b) · spain-named
-- [Head of Field & Partner Marketing (Remote Europe / East Coast)](https://jobs.ashbyhq.com/n8n/d17fc35f-9b66-412c-b2f1-a2e0c48eeccf) · spain-named
+- [Head of Field & Partner Marketing (Remote Europe)](https://jobs.ashbyhq.com/n8n/d17fc35f-9b66-412c-b2f1-a2e0c48eeccf) · spain-named
 - [Head of Global Enterprise Renewals (EMEA - Remote)](https://jobs.ashbyhq.com/n8n/3d7b16dc-f9c2-4d3e-bac5-83abc21d8b48) · spain-named
 - [Head of Product Design](https://jobs.ashbyhq.com/n8n/eee6e2dc-c565-4cef-adee-a054b59b1c28) · spain-named · 125,000–271,900 EUR/yr
+- [Head of Product Marketing (Remote Europe)](https://jobs.ashbyhq.com/n8n/bc280555-bb85-4fee-836c-3a93bf58beff) · spain-named
 - [Integrated Campaigns Manager](https://jobs.ashbyhq.com/n8n/f588077b-77f2-40cc-9e62-d961ef547817) · spain-named
 - [Internal Context Engineer](https://jobs.ashbyhq.com/n8n/d16d63fa-2198-4bde-8b00-b8bf30f19644) · spain-named · 65,500–103,600 EUR/yr
 - [Lead Deployment Strategist - EMEA](https://jobs.ashbyhq.com/n8n/b3d7abe0-8766-4a75-9018-2f38cabe01c0) · spain-named
@@ -142,9 +144,7 @@ Generated from the qualifying roles in `jobs.json`. The posting text stays in th
 - [Sr Security Engineer | Remote | Europe](https://jobs.ashbyhq.com/n8n/49e569f0-503e-4e42-a1ba-7e63684e90d3) · spain-named
 - [Staff Platform Engineer, Agentic Engineering](https://jobs.ashbyhq.com/n8n/24ad7d68-fac9-476c-b9fa-3410d73a6d7d) · spain-named · 127,500–201,600 EUR/yr
 - [Strategic Account Executive DACH](https://jobs.ashbyhq.com/n8n/e38fc9a1-7ad8-4b6e-891e-e6941079c6d4) · spain-named
-- [Strategic Account Executive Rest of Region](https://jobs.ashbyhq.com/n8n/00cff9dc-f7fc-4f71-836f-ce68acf5fb71) · spain-named
-- [Support Systems & Programs Lead | Europe Remote](https://jobs.ashbyhq.com/n8n/382a3804-81de-46fb-ade3-87e3da72572d) · spain-named
-- [Team Lead of Forward Deployment  - EMEA](https://jobs.ashbyhq.com/n8n/fb5e4f97-a769-4b87-95f4-bdc5e4c3b031) · spain-named
+- [Strategic Account Executive, France Region](https://jobs.ashbyhq.com/n8n/00cff9dc-f7fc-4f71-836f-ce68acf5fb71) · spain-named
 - [Technical Account Manager (Remote Europe)](https://jobs.ashbyhq.com/n8n/062fa075-dbda-4bbf-b264-ac339d5ab9de) · spain-named · 74,200–146,900 EUR/yr
 
 ## PlanetScale
@@ -154,7 +154,6 @@ Generated from the qualifying roles in `jobs.json`. The posting text stays in th
 ## Pleo
 
 - [Fraud Analyst](https://jobs.ashbyhq.com/pleo/19b7ebc6-18ca-4340-9346-c9cd4746c03f) · spain-named
-- [Staff Analytics Engineer](https://jobs.ashbyhq.com/pleo/f7088170-f17d-4eb1-b6e8-cb947d2bb769) · spain-named
 
 ## PostHog
 
@@ -179,11 +178,11 @@ Generated from the qualifying roles in `jobs.json`. The posting text stays in th
 - [Product Expert](https://jobs.ashbyhq.com/revenuecat/cdf67b07-fc4d-47d9-a68b-ad550a904107) · eu-eea · 133,000 USD/yr
 - [Sales & Operations Specialist, RC Capital](https://jobs.ashbyhq.com/revenuecat/8e4061ba-d01a-4c4c-a72e-9f13fbd3fbc7) · eu-eea · 167,000 USD/yr
 - [Senior Application Security Engineer](https://jobs.ashbyhq.com/revenuecat/5f454f4b-e6f1-4a63-8733-1d8f869c9b61) · eu-eea · 230,000 USD/yr
-- [Senior CRO Designer, Paywalls and Funnels](https://jobs.ashbyhq.com/revenuecat/54153e40-8c3d-4512-b65a-a1515d7bef53) · eu-eea · 205,000 USD/yr
 - [Senior Data Scientist, Product](https://jobs.ashbyhq.com/revenuecat/22cccdd0-817d-460f-9f9d-a3d0ab3e6e2b) · eu-eea · 220,000 USD/yr
 - [Senior Product Manager, Ad Monetization](https://jobs.ashbyhq.com/revenuecat/1881e14c-7cc9-45de-ba1e-96a13fabe6df) · eu-eea · 230,000 USD/yr
 - [Senior Product Manager, Analytics Features](https://jobs.ashbyhq.com/revenuecat/7a64d716-1a66-49d0-910b-a07d36d0b498) · eu-eea · 230,000 USD/yr
 - [Senior Product Manager, User Acquisition](https://jobs.ashbyhq.com/revenuecat/e2358195-187c-4d7e-8081-b27360d0064e) · eu-eea · 230,000 USD/yr
+- [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) · eu-eea · 230,000 USD/yr
 
 ## Typeform
 
