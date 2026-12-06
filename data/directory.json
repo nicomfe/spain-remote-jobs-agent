@@ -1,65 +1,5 @@
 [
   {
-    "name": "Cabify",
-    "domain": "cabify.com",
-    "ats": "greenhouse",
-    "board": "cabify",
-    "hq_country": "ES",
-    "via": "hand",
-    "startup_gate": {
-      "evidence": "hand"
-    },
-    "eligibility_class": null,
-    "evidence": null,
-    "last_crawl": "2026-12-03T04:00:03.513Z",
-    "open_role_count": 0
-  },
-  {
-    "name": "Typeform",
-    "domain": "typeform.com",
-    "ats": "greenhouse",
-    "board": "typeform",
-    "hq_country": "ES",
-    "via": "hand",
-    "startup_gate": {
-      "evidence": "hand"
-    },
-    "eligibility_class": "spain-named",
-    "evidence": "Spain",
-    "last_crawl": "2026-12-03T04:00:03.513Z",
-    "open_role_count": 2
-  },
-  {
-    "name": "TravelPerk",
-    "domain": "travelperk.com",
-    "ats": "ashby",
-    "board": "perk",
-    "hq_country": "ES",
-    "via": "hand",
-    "startup_gate": {
-      "evidence": "hand"
-    },
-    "eligibility_class": null,
-    "evidence": null,
-    "last_crawl": "2026-12-03T04:00:03.513Z",
-    "open_role_count": 0
-  },
-  {
-    "name": "Lodgify",
-    "domain": "lodgify.com",
-    "ats": "lever",
-    "board": "lodgify",
-    "hq_country": "ES",
-    "via": "hand",
-    "startup_gate": {
-      "evidence": "hand"
-    },
-    "eligibility_class": "eu-eea",
-    "evidence": "Europe",
-    "last_crawl": "2026-12-03T04:00:03.513Z",
-    "open_role_count": 2
-  },
-  {
     "name": "Tinybird",
     "domain": "tinybird.co",
     "ats": "lever",
@@ -71,112 +11,7 @@
     },
     "eligibility_class": null,
     "evidence": null,
-    "last_crawl": "2026-12-03T04:00:03.513Z",
-    "open_role_count": 0
-  },
-  {
-    "name": "Seedtag",
-    "domain": "seedtag.com",
-    "ats": "teamtailor",
-    "board": "jobs.seedtag.com",
-    "hq_country": "ES",
-    "via": "hand",
-    "startup_gate": {
-      "evidence": "hand"
-    },
-    "eligibility_class": null,
-    "evidence": null,
-    "last_crawl": "2026-12-03T04:00:03.513Z",
-    "open_role_count": 0
-  },
-  {
-    "name": "Fever",
-    "domain": "feverup.com",
-    "ats": "greenhouse",
-    "board": "feverup",
-    "hq_country": "ES",
-    "via": "hand",
-    "startup_gate": {
-      "evidence": "hand"
-    },
-    "eligibility_class": "spain-named",
-    "evidence": "Remote Spain",
-    "last_crawl": "2026-12-03T04:00:03.513Z",
-    "open_role_count": 6
-  },
-  {
-    "name": "Preply",
-    "domain": "preply.com",
-    "ats": "ashby",
-    "board": "preply",
-    "hq_country": "ES",
-    "via": "hand",
-    "startup_gate": {
-      "evidence": "hand"
-    },
-    "eligibility_class": "worldwide",
-    "evidence": "Spain",
-    "last_crawl": "2026-12-03T04:00:03.513Z",
-    "open_role_count": 1
-  },
-  {
-    "name": "Paack",
-    "domain": "paack.co",
-    "ats": "teamtailor",
-    "board": "careers.paack.co",
-    "hq_country": "ES",
-    "via": "hand",
-    "startup_gate": {
-      "evidence": "hand"
-    },
-    "eligibility_class": null,
-    "evidence": null,
-    "last_crawl": "2026-12-03T04:00:03.513Z",
-    "open_role_count": 0
-  },
-  {
-    "name": "Holded",
-    "domain": "holded.com",
-    "ats": "recruitee",
-    "board": "holded",
-    "hq_country": "ES",
-    "via": "hand",
-    "startup_gate": {
-      "evidence": "hand"
-    },
-    "eligibility_class": null,
-    "evidence": null,
-    "last_crawl": "2026-12-03T04:00:03.513Z",
-    "open_role_count": 0
-  },
-  {
-    "name": "RavenPack",
-    "domain": "ravenpack.com",
-    "ats": "teamtailor",
-    "board": "ravenpack.teamtailor.com",
-    "hq_country": "ES",
-    "via": "hand",
-    "startup_gate": {
-      "evidence": "hand"
-    },
-    "eligibility_class": null,
-    "evidence": null,
-    "last_crawl": "2026-12-03T04:00:03.513Z",
-    "open_role_count": 0
-  },
-  {
-    "name": "SWORD Health",
-    "domain": "swordhealth.com",
-    "ats": "greenhouse",
-    "board": "swordhealth",
-    "hq_country": "PT",
-    "via": "hand",
-    "startup_gate": {
-      "evidence": "hand"
-    },
-    "eligibility_class": null,
-    "evidence": null,
-    "last_crawl": "2026-12-03T04:00:03.513Z",
+    "last_crawl": "2026-12-06T04:00:03.075Z",
     "open_role_count": 0
   },
   {
@@ -191,23 +26,8 @@
     },
     "eligibility_class": "eu-eea",
     "evidence": "Remote, EMEA",
-    "last_crawl": "2026-12-03T04:00:03.513Z",
+    "last_crawl": "2026-12-06T04:00:03.075Z",
     "open_role_count": 7
-  },
-  {
-    "name": "Airalo",
-    "domain": "airalo.com",
-    "ats": "lever",
-    "board": "airalo",
-    "hq_country": "SG",
-    "via": "hand",
-    "startup_gate": {
-      "evidence": "hand"
-    },
-    "eligibility_class": "spain-named",
-    "evidence": "Spain",
-    "last_crawl": "2026-12-03T04:00:03.513Z",
-    "open_role_count": 8
   },
   {
     "name": "Bitmovin",
@@ -221,7 +41,7 @@
     },
     "eligibility_class": "eu-eea",
     "evidence": "Remote - Europe",
-    "last_crawl": "2026-12-03T04:00:03.513Z",
+    "last_crawl": "2026-12-06T04:00:03.075Z",
     "open_role_count": 1
   },
   {
@@ -234,54 +54,9 @@
     "startup_gate": {
       "evidence": "hand"
     },
-    "eligibility_class": null,
-    "evidence": null,
-    "last_crawl": "2026-12-03T04:00:03.513Z",
-    "open_role_count": 0
-  },
-  {
-    "name": "Lokalise",
-    "domain": "lokalise.com",
-    "ats": "greenhouse",
-    "board": "lokalise",
-    "hq_country": "LV",
-    "via": "hand",
-    "startup_gate": {
-      "evidence": "hand"
-    },
     "eligibility_class": "spain-named",
     "evidence": "Spain",
-    "last_crawl": "2026-12-03T04:00:03.513Z",
-    "open_role_count": 4
-  },
-  {
-    "name": "n8n",
-    "domain": "n8n.io",
-    "ats": "ashby",
-    "board": "n8n",
-    "hq_country": "DE",
-    "via": "hand",
-    "startup_gate": {
-      "evidence": "hand"
-    },
-    "eligibility_class": "spain-named",
-    "evidence": "Spain",
-    "last_crawl": "2026-12-03T04:00:03.513Z",
-    "open_role_count": 42
-  },
-  {
-    "name": "PostHog",
-    "domain": "posthog.com",
-    "ats": "ashby",
-    "board": "posthog",
-    "hq_country": "GB",
-    "via": "hand",
-    "startup_gate": {
-      "evidence": "hand"
-    },
-    "eligibility_class": "eu-eea",
-    "evidence": "EMEA Remote",
-    "last_crawl": "2026-12-03T04:00:03.513Z",
+    "last_crawl": "2026-12-06T04:00:03.075Z",
     "open_role_count": 1
   },
   {
@@ -296,23 +71,8 @@
     },
     "eligibility_class": "eu-eea",
     "evidence": "Europe",
-    "last_crawl": "2026-12-03T04:00:03.513Z",
+    "last_crawl": "2026-12-06T04:00:03.075Z",
     "open_role_count": 10
-  },
-  {
-    "name": "Sanity",
-    "domain": "sanity.io",
-    "ats": "ashby",
-    "board": "sanity",
-    "hq_country": "NO",
-    "via": "hand",
-    "startup_gate": {
-      "evidence": "hand"
-    },
-    "eligibility_class": null,
-    "evidence": null,
-    "last_crawl": "2026-12-03T04:00:03.513Z",
-    "open_role_count": 0
   },
   {
     "name": "Maze",
@@ -326,7 +86,7 @@
     },
     "eligibility_class": "spain-named",
     "evidence": "Spain",
-    "last_crawl": "2026-12-03T04:00:03.513Z",
+    "last_crawl": "2026-12-06T04:00:03.075Z",
     "open_role_count": 2
   },
   {
@@ -341,38 +101,8 @@
     },
     "eligibility_class": "eu-eea",
     "evidence": "Europe",
-    "last_crawl": "2026-12-03T04:00:03.513Z",
-    "open_role_count": 10
-  },
-  {
-    "name": "LangChain",
-    "domain": "langchain.com",
-    "ats": "ashby",
-    "board": "langchain",
-    "hq_country": "US",
-    "via": "hand",
-    "startup_gate": {
-      "evidence": "hand"
-    },
-    "eligibility_class": null,
-    "evidence": null,
-    "last_crawl": "2026-12-03T04:00:03.513Z",
-    "open_role_count": 0
-  },
-  {
-    "name": "Coder",
-    "domain": "coder.com",
-    "ats": "ashby",
-    "board": "coder",
-    "hq_country": "US",
-    "via": "hand",
-    "startup_gate": {
-      "evidence": "hand"
-    },
-    "eligibility_class": "eu-eea",
-    "evidence": "Europe",
-    "last_crawl": "2026-12-03T04:00:03.513Z",
-    "open_role_count": 1
+    "last_crawl": "2026-12-06T04:00:03.075Z",
+    "open_role_count": 9
   },
   {
     "name": "LocalStack",
@@ -386,8 +116,8 @@
     },
     "eligibility_class": "spain-named",
     "evidence": "Spain",
-    "last_crawl": "2026-12-03T04:00:03.513Z",
-    "open_role_count": 2
+    "last_crawl": "2026-12-06T04:00:03.075Z",
+    "open_role_count": 1
   },
   {
     "name": "LiveKit",
@@ -401,23 +131,8 @@
     },
     "eligibility_class": "eu-eea",
     "evidence": "Europe",
-    "last_crawl": "2026-12-03T04:00:03.513Z",
+    "last_crawl": "2026-12-06T04:00:03.075Z",
     "open_role_count": 5
-  },
-  {
-    "name": "DuckDuckGo",
-    "domain": "duckduckgo.com",
-    "ats": "ashby",
-    "board": "duck-duck-go",
-    "hq_country": "US",
-    "via": "hand",
-    "startup_gate": {
-      "evidence": "hand"
-    },
-    "eligibility_class": "spain-named",
-    "evidence": "Spain",
-    "last_crawl": "2026-12-03T04:00:03.513Z",
-    "open_role_count": 1
   },
   {
     "name": "Qdrant",
@@ -431,23 +146,8 @@
     },
     "eligibility_class": "spain-named",
     "evidence": "Spain",
-    "last_crawl": "2026-12-03T04:00:03.513Z",
+    "last_crawl": "2026-12-06T04:00:03.075Z",
     "open_role_count": 5
-  },
-  {
-    "name": "Customer.io",
-    "domain": "customer.io",
-    "ats": "greenhouse",
-    "board": "customerio",
-    "hq_country": "US",
-    "via": "hand",
-    "startup_gate": {
-      "evidence": "hand"
-    },
-    "eligibility_class": "eu-eea",
-    "evidence": "Remote EMEA",
-    "last_crawl": "2026-12-03T04:00:03.513Z",
-    "open_role_count": 4
   },
   {
     "name": "PlanetScale",
@@ -461,37 +161,7 @@
     },
     "eligibility_class": "eu-eea",
     "evidence": "Remote - EMEA",
-    "last_crawl": "2026-12-03T04:00:03.513Z",
-    "open_role_count": 1
-  },
-  {
-    "name": "Chainguard",
-    "domain": "chainguard.dev",
-    "ats": "greenhouse",
-    "board": "chainguard",
-    "hq_country": "US",
-    "via": "hand",
-    "startup_gate": {
-      "evidence": "hand"
-    },
-    "eligibility_class": "spain-named",
-    "evidence": "Spain",
-    "last_crawl": "2026-12-03T04:00:03.513Z",
-    "open_role_count": 3
-  },
-  {
-    "name": "Pleo",
-    "domain": "pleo.io",
-    "ats": "ashby",
-    "board": "pleo",
-    "hq_country": "DK",
-    "via": "hand",
-    "startup_gate": {
-      "evidence": "hand"
-    },
-    "eligibility_class": "spain-named",
-    "evidence": "Spain",
-    "last_crawl": "2026-12-03T04:00:03.513Z",
+    "last_crawl": "2026-12-06T04:00:03.075Z",
     "open_role_count": 1
   }
 ]
