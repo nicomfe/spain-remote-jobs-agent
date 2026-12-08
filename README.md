@@ -63,15 +63,28 @@ Follow the [Windsurf MCP documentation](https://docs.windsurf.com/windsurf/casca
 
 Point any streamable HTTP client at `https://spain-remote-agent.nicofetter.com/mcp`.
 
-Once the server is connected, ask for Spain-employable startup roles, or why a startup is listed. Apply tools are not on this server.
+## Tools
+
+The server exposes two tools. Both read the published Directory. Apply tools are not on this server.
+
+### `find_jobs`
+
+Open Spain-employable roles. Call it with no arguments for the current list, or pass filters:
+
+| Argument | Use |
+|----------|-----|
+| `role` | Words in the role title. |
+| `text` | Words in the title, company, location, or posting text. |
+| `eligibility_class` | One of `spain-named`, `eu-eea`, `worldwide`, `contractor`. |
+| `min_stated_pay` | Keep postings whose stated pay (max, or min when there is no max) is at least this figure, in the posting's own currency and period. Roles with no stated pay are left out. |
+
+When nothing matches, `empty.filter` names the filter that removed every match.
+
+### `get_startup`
+
+Why one company is on the Directory. Pass `name` (for example Cabify) or `domain` (for example `cabify.com`). The reply is the stored startup-gate evidence: a hand company, a YC batch, or a known headcount under the cap, plus a URL.
 
 The source of truth is the public directory of startups that will employ someone remotely from Spain. This repo publishes that Directory as JSON, crawls the boards of companies already kept, and later hosts a read-only agent surface.
-
-## Quick path
-
-1. Read this file for the product rules.
-2. Open [`data/JOBS.md`](data/JOBS.md) for the current roles. `data/directory.json` and `data/jobs.json` are the published Directory. The hand seed lives in `data/hand.json`.
-3. Implementers load [.cursor/skills/orchestrator/SKILL.md](.cursor/skills/orchestrator/SKILL.md). Terms live in [GLOSSARY.md](GLOSSARY.md).
 
 ## Who gets on the Directory
 
