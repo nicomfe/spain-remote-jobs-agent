@@ -76,6 +76,20 @@ test("find_jobs filters by role, text, eligibility class, and stated pay", () =>
   assert.equal(byPay.jobs.some((job) => job.stated_pay == null), false);
 });
 
+test("find_jobs points an Ashby posting at its application form", () => {
+  const found = findJobs(jobs, { role: "Staff Engineer" });
+  const role = found.jobs.find((job) => job.id === "ashby:acme:aaaa-1111");
+  assert.equal(role.url, "https://jobs.ashbyhq.com/acme/aaaa-1111");
+  assert.equal(role.apply_url, "https://jobs.ashbyhq.com/acme/aaaa-1111/application");
+});
+
+test("find_jobs keeps a Greenhouse url as the application url", () => {
+  const found = findJobs(jobs, { role: "Backend Engineer" });
+  const role = found.jobs.find((job) => job.id === "greenhouse:cabify:1001");
+  assert.equal(role.url, "https://job-boards.greenhouse.io/cabify/jobs/1001");
+  assert.equal(role.apply_url, role.url);
+});
+
 test("an empty find_jobs result names the filter that removed every match", () => {
   const byRole = findJobs(jobs, { role: "astronaut" });
   assert.equal(byRole.matches, 0);

@@ -59,7 +59,8 @@ const TOOLS = {
       title: "Application questions for a found job",
       description:
         "Questions for one posting already returned by find_jobs. No network. " +
-        "When no form is on file, the posting URL is returned.",
+        "When no form is on file, apply_url is the application form " +
+        "(an Ashby posting's form is its URL plus /application).",
       inputSchema: {
         type: "object",
         required: ["id"],

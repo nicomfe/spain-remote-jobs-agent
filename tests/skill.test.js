@@ -18,6 +18,8 @@ test("the skill says when to call find_jobs, get_startup, and the apply tools", 
   assert.match(skill, /Call when looking up qualifying roles/i);
   assert.match(skill, /Call when explaining why a startup is on the directory/i);
   assert.match(skill, /Call after `find_jobs` has returned a posting/i);
+  assert.match(skill, /apply_url/);
+  assert.match(skill, /\/application/);
   assert.match(skill, /Call when filling the application/i);
   assert.match(skill, /Call when the person needs who to write to/i);
   assert.match(skill, /Call only to send or draft after the person has said yes/i);

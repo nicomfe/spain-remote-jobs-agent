@@ -7,6 +7,7 @@
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { applicationUrl } from "../lib/application-url.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const META = JSON.parse(readFileSync(join(ROOT, "server.json"), "utf8"));
@@ -175,7 +176,8 @@ export function findJobs(jobs, args = {}) {
   };
 
   if (remaining.length) {
-    return { jobs: remaining, matches: remaining.length, filters };
+    const jobs = remaining.map((job) => ({ ...job, apply_url: applicationUrl(job) }));
+    return { jobs, matches: jobs.length, filters };
   }
 
   let reason;
@@ -244,8 +246,10 @@ const TOOLS = {
         "Open Spain-employable roles from jobs.json. Filter by role (title text), " +
         "text (title, company, location, or posting text), eligibility class " +
         `(${ELIGIBILITY_CLASSES.join(", ")}), and min_stated_pay when the posting ` +
-        "states pay. Roles with no stated pay are left out of a pay filter. When " +
-        "nothing matches, empty.filter names the filter that removed every match.",
+        "states pay. Roles with no stated pay are left out of a pay filter. " +
+        "url is the posting. apply_url is the application form; on Ashby that is " +
+        "the posting URL plus /application. When nothing matches, empty.filter " +
+        "names the filter that removed every match.",
       inputSchema: {
         type: "object",
         properties: {

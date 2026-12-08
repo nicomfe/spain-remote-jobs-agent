@@ -48,11 +48,14 @@ function locationLabel(job) {
 }
 
 export function toRole(job) {
+  const url = job.ats === "greenhouse" ? job.applyUrl || job.url : job.url || job.applyUrl;
+  const applyUrl = job.applyUrl || job.url || url;
   return {
     id: `${job.ats}:${job.board}:${job.externalId}`,
     company: job.companyName,
     title: job.title,
-    url: job.ats === "greenhouse" ? job.applyUrl || job.url : job.url || job.applyUrl,
+    url,
+    apply_url: applyUrl,
     ats: job.ats,
     board: job.board,
     location: locationLabel(job),

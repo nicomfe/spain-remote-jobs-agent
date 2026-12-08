@@ -13,7 +13,7 @@ Public MCP (`https://spain-remote-agent.nicofetter.com/mcp`) is read-only: `find
 
 ### `find_jobs` (public MCP)
 
-Call when looking up qualifying roles: open Spain-employable postings already on disk. Optional filters: `role` (title), `text` (title, company, location, or posting text), `eligibility_class` (`spain-named`, `eu-eea`, `worldwide`, `contractor`), `min_stated_pay` (stated pay on the posting; roles with no stated pay drop out of a pay filter).
+Call when looking up qualifying roles: open Spain-employable postings already on disk. Optional filters: `role` (title), `text` (title, company, location, or posting text), `eligibility_class` (`spain-named`, `eu-eea`, `worldwide`, `contractor`), `min_stated_pay` (stated pay on the posting; roles with no stated pay drop out of a pay filter). Each role has `url` (the posting) and `apply_url` (the form). On Ashby, `apply_url` is the posting URL plus `/application`.
 
 Do not call it to explain why a company is listed, and do not treat it as apply.
 
@@ -23,7 +23,7 @@ Call when explaining why a startup is on the directory. Pass `name` or `domain`.
 
 ### `job_questions` (stdio apply)
 
-Call after `find_jobs` has returned a posting, when the person wants the application questions. Pass that job `id`. No network. If no form is on file, use the posting URL.
+Call after `find_jobs` has returned a posting, when the person wants the application questions. Pass that job `id`. No network. If no form is on file, open `apply_url`.
 
 ### `application_guide` (stdio apply)
 

@@ -39,6 +39,20 @@ test("Greenhouse and Ashby boards each produce roles in jobs.json", async () => 
   assert.equal(written.length, fromGreenhouse.length + fromAshby.length);
 });
 
+test("an Ashby role keeps the posting url and stores the application form", async () => {
+  const roles = await withFixtures([ashby], () => crawlBoards([ashby]));
+  const role = roles.find((item) => item.id === "ashby:acme:aaaa-1111");
+  assert.equal(role.url, "https://jobs.ashbyhq.com/acme/aaaa-1111");
+  assert.equal(role.apply_url, "https://jobs.ashbyhq.com/acme/aaaa-1111/application");
+});
+
+test("a Greenhouse role still publishes the board url", async () => {
+  const roles = await withFixtures([greenhouse], () => crawlBoards([greenhouse]));
+  const role = roles.find((item) => item.id === "greenhouse:cabify:1001");
+  assert.equal(role.url, "https://job-boards.greenhouse.io/cabify/jobs/1001");
+  assert.equal(role.apply_url, role.url);
+});
+
 test("each role has a place class from the location classifier", async () => {
   const roles = await withFixtures([greenhouse, ashby], () => crawlBoards([greenhouse, ashby]));
   assert.ok(roles.length > 0);

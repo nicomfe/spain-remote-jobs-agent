@@ -81,6 +81,14 @@ test("job_questions returns the application questions for a found job", () => {
   assert.equal(result.questions.some((item) => item.prompt === "Why do you want this role?"), true);
 });
 
+test("job_questions for an Ashby posting with no form names the application URL", () => {
+  const result = jobQuestions(applyStore(), { id: ACME_ID });
+  assert.equal(result.url, "https://jobs.ashbyhq.com/acme/aaaa-1111");
+  assert.equal(result.apply_url, "https://jobs.ashbyhq.com/acme/aaaa-1111/application");
+  assert.deepEqual(result.questions, []);
+  assert.match(result.note, /apply_url/);
+});
+
 test("job_questions for a found job with no form on file names the posting URL", () => {
   const result = jobQuestions(applyStore(), { id: SUPPORT_ID });
   assert.equal(result.id, SUPPORT_ID);
