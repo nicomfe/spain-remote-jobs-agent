@@ -1,5 +1,70 @@
 # Spain remote jobs
 
+## Use the public MCP
+
+The public server is [com.nicofetter/spain-remote-jobs-agent](https://spain-remote-agent.nicofetter.com/mcp). It is read-only: `find_jobs` and `get_startup`. No clone and no API key.
+
+**Standard config** for a client that takes a JSON block:
+
+```json
+{
+  "mcpServers": {
+    "spain-remote-jobs": {
+      "type": "http",
+      "url": "https://spain-remote-agent.nicofetter.com/mcp"
+    }
+  }
+}
+```
+
+#### VS Code
+
+Click one of the buttons below to install directly:
+
+[<img src="https://img.shields.io/badge/VS_Code-VS_Code?style=flat-square&label=Install%20Server&color=0098FF" alt="Install in VS Code">](https://insiders.vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522spain-remote-jobs%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fspain-remote-agent.nicofetter.com%252Fmcp%2522%257D) [<img alt="Install in VS Code Insiders" src="https://img.shields.io/badge/VS_Code_Insiders-VS_Code_Insiders?style=flat-square&label=Install%20Server&color=24bfa5">](https://insiders.vscode.dev/redirect?url=vscode-insiders%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522spain-remote-jobs%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fspain-remote-agent.nicofetter.com%252Fmcp%2522%257D)
+
+Or install via the VS Code CLI:
+
+```bash
+code --add-mcp '{"name":"spain-remote-jobs","type":"http","url":"https://spain-remote-agent.nicofetter.com/mcp"}'
+```
+
+#### Cursor
+
+[<img src="https://cursor.com/deeplink/mcp-install-dark.svg" alt="Install in Cursor">](https://cursor.com/en/install-mcp?name=Spain%20remote%20jobs&config=eyJ1cmwiOiJodHRwczovL3NwYWluLXJlbW90ZS1hZ2VudC5uaWNvZmV0dGVyLmNvbS9tY3AifQ%3D%3D)
+
+Or go to `Cursor Settings` → `MCP` → `Add new MCP Server` and use the URL `https://spain-remote-agent.nicofetter.com/mcp`.
+
+#### Claude Code
+
+```bash
+claude mcp add --transport http spain-remote-jobs https://spain-remote-agent.nicofetter.com/mcp
+```
+
+#### Claude Desktop
+
+Open **Settings → Connectors → Add custom connector** and enter `https://spain-remote-agent.nicofetter.com/mcp`. No sign-in. Follow the [custom connector guide](https://claude.com/docs/connectors/custom/add-unlisted).
+
+#### Windsurf
+
+```json
+{
+  "mcpServers": {
+    "spain-remote-jobs": {
+      "serverUrl": "https://spain-remote-agent.nicofetter.com/mcp"
+    }
+  }
+}
+```
+
+Follow the [Windsurf MCP documentation](https://docs.windsurf.com/windsurf/cascade/mcp).
+
+#### Other clients
+
+Point any streamable HTTP client at `https://spain-remote-agent.nicofetter.com/mcp`.
+
+Once the server is connected, ask for Spain-employable startup roles, or why a startup is listed. Apply tools are not on this server.
+
 The source of truth is the public directory of startups that will employ someone remotely from Spain. This repo publishes that Directory as JSON, crawls the boards of companies already kept, and later hosts a read-only agent surface.
 
 ## Quick path
