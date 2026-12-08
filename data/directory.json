@@ -11,7 +11,7 @@
     },
     "eligibility_class": null,
     "evidence": null,
-    "last_crawl": "2026-12-07T04:00:02.082Z",
+    "last_crawl": "2026-12-08T04:00:02.930Z",
     "open_role_count": 0
   },
   {
@@ -26,7 +26,7 @@
     },
     "eligibility_class": "eu-eea",
     "evidence": "Remote, EMEA",
-    "last_crawl": "2026-12-07T04:00:02.082Z",
+    "last_crawl": "2026-12-08T04:00:02.930Z",
     "open_role_count": 7
   },
   {
@@ -41,7 +41,7 @@
     },
     "eligibility_class": "eu-eea",
     "evidence": "Remote - Europe",
-    "last_crawl": "2026-12-07T04:00:02.082Z",
+    "last_crawl": "2026-12-08T04:00:02.930Z",
     "open_role_count": 1
   },
   {
@@ -56,7 +56,7 @@
     },
     "eligibility_class": "spain-named",
     "evidence": "Spain",
-    "last_crawl": "2026-12-07T04:00:02.082Z",
+    "last_crawl": "2026-12-08T04:00:02.930Z",
     "open_role_count": 1
   },
   {
@@ -71,8 +71,8 @@
     },
     "eligibility_class": "eu-eea",
     "evidence": "Europe",
-    "last_crawl": "2026-12-07T04:00:02.082Z",
-    "open_role_count": 10
+    "last_crawl": "2026-12-08T04:00:02.930Z",
+    "open_role_count": 11
   },
   {
     "name": "Maze",
@@ -86,7 +86,7 @@
     },
     "eligibility_class": "spain-named",
     "evidence": "Spain",
-    "last_crawl": "2026-12-07T04:00:02.082Z",
+    "last_crawl": "2026-12-08T04:00:02.930Z",
     "open_role_count": 2
   },
   {
@@ -101,8 +101,8 @@
     },
     "eligibility_class": "eu-eea",
     "evidence": "Europe",
-    "last_crawl": "2026-12-07T04:00:02.082Z",
-    "open_role_count": 9
+    "last_crawl": "2026-12-08T04:00:02.930Z",
+    "open_role_count": 8
   },
   {
     "name": "LocalStack",
@@ -116,7 +116,7 @@
     },
     "eligibility_class": "spain-named",
     "evidence": "Spain",
-    "last_crawl": "2026-12-07T04:00:02.082Z",
+    "last_crawl": "2026-12-08T04:00:02.930Z",
     "open_role_count": 1
   },
   {
@@ -131,7 +131,7 @@
     },
     "eligibility_class": "eu-eea",
     "evidence": "Europe",
-    "last_crawl": "2026-12-07T04:00:02.082Z",
+    "last_crawl": "2026-12-08T04:00:02.930Z",
     "open_role_count": 5
   },
   {
@@ -146,7 +146,7 @@
     },
     "eligibility_class": "spain-named",
     "evidence": "Spain",
-    "last_crawl": "2026-12-07T04:00:02.082Z",
+    "last_crawl": "2026-12-08T04:00:02.930Z",
     "open_role_count": 5
   },
   {
@@ -161,7 +161,7 @@
     },
     "eligibility_class": "eu-eea",
     "evidence": "Remote - EMEA",
-    "last_crawl": "2026-12-07T04:00:02.082Z",
+    "last_crawl": "2026-12-08T04:00:02.930Z",
     "open_role_count": 1
   }
 ]

@@ -2,7 +2,7 @@
 
 Generated from the qualifying roles in `jobs.json`. The posting text stays in that file.
 
-42 roles at 10 companies. 19 roles state pay.
+42 roles at 10 companies. 18 roles state pay.
 
 ## Amplemarket
 
@@ -33,6 +33,7 @@ Generated from the qualifying roles in `jobs.json`. The posting text stays in th
 - [Production Designer](https://jobs.ashbyhq.com/linear/5b9997fd-7507-4437-8fd7-14178c99ab5d) · eu-eea
 - [Production Designer](https://jobs.ashbyhq.com/linear/b32de590-06ce-47d4-8994-66b936df908d) · eu-eea
 - [Senior / Staff Fullstack Engineer](https://jobs.ashbyhq.com/linear/d3bc1ced-3ce4-4086-a050-555055dbb1ff) · eu-eea
+- [Senior / Staff Product Designer](https://jobs.ashbyhq.com/linear/ba8a41d2-4198-481a-a7f4-e09c5364ff7f) · eu-eea
 - [Senior / Staff Product Engineer](https://jobs.ashbyhq.com/linear/069c4628-88d7-4e4d-b393-c996fc7f3076) · eu-eea
 
 ## LiveKit
@@ -72,6 +73,5 @@ Generated from the qualifying roles in `jobs.json`. The posting text stays in th
 - [Senior Application Security Engineer](https://jobs.ashbyhq.com/revenuecat/5f454f4b-e6f1-4a63-8733-1d8f869c9b61) · eu-eea · 230,000 USD/yr
 - [Senior Data Scientist, Product](https://jobs.ashbyhq.com/revenuecat/22cccdd0-817d-460f-9f9d-a3d0ab3e6e2b) · eu-eea · 220,000 USD/yr
 - [Senior Product Manager, Ad Monetization](https://jobs.ashbyhq.com/revenuecat/1881e14c-7cc9-45de-ba1e-96a13fabe6df) · eu-eea · 230,000 USD/yr
-- [Senior Product Manager, Analytics Features](https://jobs.ashbyhq.com/revenuecat/7a64d716-1a66-49d0-910b-a07d36d0b498) · eu-eea · 230,000 USD/yr
 - [Senior Product Manager, User Acquisition](https://jobs.ashbyhq.com/revenuecat/e2358195-187c-4d7e-8081-b27360d0064e) · eu-eea · 230,000 USD/yr
 - [Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6) · eu-eea · 230,000 USD/yr
