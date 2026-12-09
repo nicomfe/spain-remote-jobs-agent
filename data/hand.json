@@ -34,5 +34,6 @@
   {"name":"Customer.io","domain":"customer.io","ats":"greenhouse","board":"customerio","hq_country":"US","via":"hand","startup_gate":{"evidence":"hand"},"recheck":"no"},
   {"name":"PlanetScale","domain":"planetscale.com","ats":"greenhouse","board":"planetscale","hq_country":"US","via":"hand","startup_gate":{"evidence":"hand"}},
   {"name":"Chainguard","domain":"chainguard.dev","ats":"greenhouse","board":"chainguard","hq_country":"US","via":"hand","startup_gate":{"evidence":"hand"},"recheck":"no"},
-  {"name":"Pleo","domain":"pleo.io","ats":"ashby","board":"pleo","hq_country":"DK","via":"hand","startup_gate":{"evidence":"hand"},"recheck":"no"}
+  {"name":"Pleo","domain":"pleo.io","ats":"ashby","board":"pleo","hq_country":"DK","via":"hand","startup_gate":{"evidence":"hand"},"recheck":"no"},
+  {"name":"Jimdo","domain":"jimdo.com","ats":"ashby","board":"jimdo","hq_country":"DE","via":"hand","startup_gate":{"evidence":"hand"} }
 ]
